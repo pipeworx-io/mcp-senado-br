@@ -1,0 +1,74 @@
+[
+  {
+    "name": "senado_senators",
+    "description": "List sitting senators of the Brazilian Senado Federal with party, state and contact email, optionally filtered by state, party or name. Source: Senado Federal.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "uf": {
+          "type": "string",
+          "description": "State code, e.g. \"SP\"."
+        },
+        "partido": {
+          "type": "string",
+          "description": "Party abbreviation, e.g. \"PT\", \"PL\"."
+        },
+        "nome": {
+          "type": "string",
+          "description": "Part of a senator name."
+        }
+      },
+      "required": []
+    }
+  },
+  {
+    "name": "senado_processes",
+    "description": "List legislative processes (bills, constitutional amendments) in the Brazilian Senado Federal by type, year and number, with ementa, situation and authorship. Source: Senado Federal.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "sigla": {
+          "type": "string",
+          "description": "Type: PL, PEC, PLP, PDL, PRS. Default PL."
+        },
+        "ano": {
+          "type": "number",
+          "description": "Year, e.g. 2025."
+        },
+        "numero": {
+          "type": "number",
+          "description": "Number within the year, e.g. 3."
+        },
+        "limit": {
+          "type": "number",
+          "description": "Max results (default 20, max 100)."
+        }
+      },
+      "required": [
+        "ano"
+      ]
+    }
+  },
+  {
+    "name": "senado_plenary_votes",
+    "description": "List nominal plenary votes of the Brazilian Senado Federal in a date range (up to 60 days), with matter, description and tally. Source: Senado Federal.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "data_inicio": {
+          "type": "string",
+          "description": "Start YYYY-MM-DD. Default 14 days ago."
+        },
+        "data_fim": {
+          "type": "string",
+          "description": "End YYYY-MM-DD. Default today."
+        },
+        "limit": {
+          "type": "number",
+          "description": "Max votes (default 20, max 100)."
+        }
+      },
+      "required": []
+    }
+  }
+]

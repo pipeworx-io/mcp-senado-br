@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-senado-br",
+  "version": "0.1.0",
+  "description": "Senado Federal pack. Senators, legislative processes and plenary votes of the Senado Federal, the Brazilian upper house.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-senado-br": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "senado-br"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-senado-br.git"
+  },
+  "mcpName": "io.github.pipeworx-io/senado-br",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "senado-br",
+    "gatewaySlug": "senado-br",
+    "sourceHash": "v1-639db2a172a4c8b65fb9d90bf0a3d9fe3170cf919fca5b9874e9026cd8853405",
+    "sourceCommit": "abe760c740667367ada0e70692a0690f8ef79304"
+  }
+}
